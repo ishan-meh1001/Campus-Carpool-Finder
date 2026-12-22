@@ -2,18 +2,12 @@
 
 A full-stack MERN carpooling web platform designed for college communities to share rides, split travel costs, and commute safely.
 
-
-
----
-
 ## Architecture Overview
-
 - **Frontend**: React (Vite), React Router DOM, Axios, Tailwind CSS, Lucide Icons
 - **Backend**: Node.js, Express.js REST API
 - **Database**: MongoDB with Mongoose ODM
 - **Authentication**: JWT (JSON Web Token), bcryptjs password hashing
 
----
 
 ## Project Structure
 
